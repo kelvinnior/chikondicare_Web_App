@@ -1,0 +1,1 @@
+ChikondiCare is a clinic operations and patient care web application built with PHP 8.1+, MySQL/MariaDB, PDO, and Chart.js. It replaces fragmented registers with auditable workflows across reception, consultations, billing, and administration:
