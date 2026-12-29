@@ -1,0 +1,16 @@
+{
+  "name": "chikondicare/clinic-system",
+  "description": "ChikondiCare community health centre management system",
+  "type": "project",
+  "autoload": {
+    "psr-4": {
+      "App\\": "src/"
+    }
+  },
+  "require": {
+    "php": ">=8.1",
+    "vlucas/phpdotenv": "^5.8",
+    "dompdf/dompdf": "^3.1",
+    "phpoffice/phpspreadsheet": "^5.11"
+  }
+}
